@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tennis</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <style>
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: white;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .container {
+      width: 90%;
+      margin: auto;
+    }
+
+    header {
+      background: white;
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 0;
+    }
+
+    .brand img {
+      width: 90px;
+      height: 70px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 15px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      color: #222;
+      padding: 10px;
+    }
+
+    .nav-links a:hover {
+      color: #0e3495;
+      border: 1px solid #0e3495;
+      border-radius: 50px;
+    }
+
+    .book-button {
+      background: white;
+      color: #0e3495;
+      padding: 12px 20px;
+      border: 1px solid #0e3495;
+      border-radius: 20px;
+    }
+
+    .book-button:hover {
+      background: #0e3495;
+      color: white;
+    }
+
+    .hero {
+      padding: 30px 0;
+    }
+
+    .hero-banner {
+      width: 92%;
+      height: 700px;
+      margin: auto;
+      background-image: url("imgs/banner.png");
+      background-size: cover;
+      background-position: center;
+      border-radius: 25px;
+    }
+
+    .hero-content {
+      text-align: center;
+      color: white;
+      padding-top: 150px;
+    }
+
+    .hero-title {
+      font-size: 55px;
+      margin: 0;
+    }
+
+    .hero-title span {
+      display: block;
+      margin-top: 10px;
+    }
+
+    .hero-copy {
+      width: 60%;
+      margin: 25px auto;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .primary-btn {
+      display: inline-block;
+      background: #0e3495;
+      color: white;
+      padding: 15px 25px;
+      border-radius: 20px;
+    }
+
+    .bottom-info {
+      width: 85%;
+      margin: 170px auto 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .info-block {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .info-text {
+      color: white;
+      text-align: left;
+    }
+
+    .info-text strong {
+      display: block;
+      font-size: 18px;
+    }
+
+    .info-text span {
+      font-size: 14px;
+    }
+
+    .info-icon img {
+      width: 80px;
+      height: 60px;
+     border-radius: 10px;    
+    }
+
+    .socials {
+      display: flex;
+      gap: 15px;
+    }
+
+    .socials a {
+      color: white;
+    }
+
+    .socials a:hover {
+      color: #0e3495;
+    }
+
+    @media (max-width: 760px) {
+
+      .nav-wrap {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .hero-banner {
+        height: 600px;
+      }
+
+      .hero-title {
+        font-size: 40px;
+      }
+
+      .hero-copy {
+        width: 80%;
+      }
+
+      .bottom-info {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <div class="nav-wrap">
+        <a href="#" class="brand">
+          <img src="imgs/logo.png" alt="Logo">
+        </a>
+        <nav>
+          <ul class="nav-links">
+            <li>
+              <a href="#">About Us</a>
+            </li>
+            <li>
+              <a href="#">Services</a>
+            </li>
+            <li>
+              <a href="Coaches.html">Coaches</a>
+            </li>
+            <li>
+              <a href="#">Events</a>
+            </li>
+            <li>
+              <a href="#">Contacts</a>
+            </li>
+          </ul>
+        </nav>
+        <a href="#" class="book-button">
+          Book now
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-banner">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Unleash Your Inner Champion Today.
+            <span>
+              All In One Place.
+            </span>
+          </h1>
+          <p class="hero-copy">
+            Join the ultimate tennis experience --- where passion meets performance,
+            and every swing brings you closer to victory.
+          </p>
+          <a href="#" class="primary-btn">
+            Start your own journey
+          </a>
+          <div class="bottom-info">
+            <div class="info-block">
+              <div class="info-text">
+                <strong>
+                  Train with real professionals
+                </strong>
+                <span>
+                  Get the real results
+                </span>
+              </div>
+              <div class="info-icon">
+                <img src="imgs/people.png" alt="People">
+              </div>
+            </div>
+
+            <div class="socials">
+              <a href="#">
+                <i class="fa fa-facebook"></i>
+                Facebook
+              </a>
+              <a href="#">
+                <i class="fa fa-instagram"></i>
+                Instagram
+              </a>
+              <a href="#">
+                <i class="fa fa-twitter"></i>
+                Twitter
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

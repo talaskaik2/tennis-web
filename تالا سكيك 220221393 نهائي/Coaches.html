@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Coaches</title>
+
+  <style>
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: white;
+      color: #111827;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1500px;
+      margin: auto;
+    }
+
+    main {
+      padding: 40px 0;
+    }
+
+    .coach-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+
+    .coach-image {
+      width: 100%;
+      height: 520px;
+      object-fit: cover;
+      border-radius: 25px;
+    }
+    .coach-image:hover {
+      opacity: 0.7;
+    }
+
+    .coach-info {
+      background: #ebedef;
+      border-radius: 25px;
+      padding: 30px;
+      min-height: 460px;
+    }
+
+    .mini-tag {
+      color: #4db3e9;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .coach-name {
+      font-size: 45px;
+      margin: 20px 0 10px;
+      color: #0f172a;
+    }
+
+    .coach-description {
+      font-size: 17px;
+      line-height: 1.7;
+      color: #475569;
+    }
+
+    .coach-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+    margin: 25px 0;
+    }
+
+    .stat-box {
+    background: #4db3e9;
+    border-radius: 18px;
+    padding: 20px 10px;
+    text-align: center;
+    border-top: 5px solid #4db3e9;
+    }
+
+    .stat-box:hover {
+    background: #3ca6df;
+    border-top: 5px solid #0e3495;
+    }
+
+    .stat-number {
+    display: block;
+    font-size: 30px;
+    font-weight: bold;
+    color: #0e3495;
+    }
+
+    .stat-text {
+    font-size: 14px;
+    }
+
+    .booking-box {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .booking-btn {
+      background: #0e3495;
+      color: white;
+      padding: 18px 20px;
+      border-radius: 18px;
+    }
+
+    .booking-btn:hover {
+      background: #153fc8;
+    }
+
+    .booking-divider {
+      width: 2px;
+      height: 50px;
+      background: #0e3495;
+    }
+
+    .booking-box p {
+      line-height: 1.5;
+    }
+
+    .booking-form-wrap {
+      background: #4db3e9;
+      border-radius: 25px;
+      margin-top: 40px;
+      padding: 30px;
+    }
+
+    .booking-copy {
+      text-align: center;
+      color: white;
+    }
+
+    .booking-copy h3 {
+      font-size: 30px;
+    }
+
+    .form-grid {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .field {
+      width: 180px;
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      height: 50px;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 20px;
+      box-sizing: border-box;
+    }
+
+    .submit-btn {
+      height: 50px;
+      width: 180px;
+      border: none;
+      border-radius: 20px;
+      background: #0e3495;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .submit-btn:hover {
+      background: #102d8f;
+    }
+
+    @media (max-width: 900px) {
+
+      .coach-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .coach-stats {
+        grid-template-columns: 1fr;
+      }
+
+      .booking-box {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <div class="container">
+      <section class="coach-grid">
+        <div>
+          <img
+            src="imgs/coach.webp"
+            alt="Roger Federer"
+            class="coach-image"
+          >
+        </div>
+        <div class="coach-info">
+          <span class="mini-tag">
+            PTR Certified Tennis Instructor
+          </span>
+          <h1 class="coach-name">
+            Roger Federer
+          </h1>
+          <p class="coach-description">
+            Professional tennis coach with years of experience,
+            helping players of all ages improve their skills and enjoy the game.
+          </p>
+
+          <div class="coach-stats">
+            <div class="stat-box">
+              <span class="stat-number">
+                +150
+              </span>
+              <span class="stat-text">
+                Trained Students of all ages
+              </span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-number">
+                +5
+              </span>
+              <span class="stat-text">
+                Years of coaches experience
+              </span>
+            </div>
+
+            <div class="stat-box">
+              <span class="stat-number">
+                +1000
+              </span>
+              <span class="stat-text">
+                hours of on-court coaching
+              </span>
+            </div>
+          </div>
+
+          <div class="booking-box">
+            <a href="#contact-form" class="booking-btn">
+              Book a class
+            </a>
+            <span class="booking-divider"></span>
+            <p>
+              your data, choose your time<br>
+              and enjoy the game
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking-form-wrap" id="contact-form">
+        <div class="booking-copy">
+          <h3>
+            Need help choosing the right coach?
+          </h3>
+        </div>
+        <form>
+          <div class="form-grid">
+            <div class="field">
+              <input
+                type="text"
+                placeholder="Your Name"
+              >
+            </div>
+
+            <div class="field">
+              <input
+                type="number"
+                value="0"
+                min="0"
+                max="100"
+                step="1"
+              >
+            </div>
+
+            <div class="field">
+              <input
+                type="email"
+                placeholder="Your Email"
+              >
+            </div>
+
+            <div class="field">
+              <select>
+                <option selected>
+                  Male
+                </option>
+                <option>
+                  Female
+                </option>
+              </select>
+            </div>
+
+            <button type="submit" class="submit-btn">
+              Get in Touch
+            </button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+  </main>
+</body>
+</html>
